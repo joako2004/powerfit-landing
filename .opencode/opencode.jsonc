@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "engram": {
+      "type": "local", // En OpenCode usamos "local" para procesos del sistema
+      "enabled": true,
+      "command": [
+        "engram",
+        "mcp",
+        "--tools=agent"
+      ],
+      "environment": {
+        "ENGRAM_MODE": "project"
+      }
+    }
+  }
+}
